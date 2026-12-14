@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-11-15",
   "generated_at": "2026-12-14T11:50:58.852062+08:00",
-  "source_note": "历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。",
+  "source_note": "历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。；AI 文案已补全；每个项目使用同一份 AI 解读，复用于其出现的所有历史日期。",
   "report_text": "GitHub 热门开源软件日报（历史回补）\n日期：2026-11-15\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\n\n1. Gathin23/cleanyourtv\n说明：Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.\n链接：https://github.com/Gathin23/cleanyourtv\n\n2. storytold/craft-anything\n说明：Craft Anything: understand how any software works, and craft your own.\n链接：https://github.com/storytold/craft-anything\n\n3. heydamir/unslop\n说明：A Claude skill that turns vibecoded, AI-looking UI into a designed interface\n链接：https://github.com/heydamir/unslop\n\n4. deepseek-ai/DeepInfer\n说明：DeepInfer: High-performance, large-scale inference framework for DeepSeek models\n链接：https://github.com/deepseek-ai/DeepInfer\n\n5. deepseek-ai/dsh-superagent-prototype\n说明：Towards a More Autonomous Agent System\n链接：https://github.com/deepseek-ai/dsh-superagent-prototype\n\n6. anefzaoui/misterdownloadmanager\n说明：misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux\n链接：https://github.com/anefzaoui/misterdownloadmanager\n\n7. Zagitta/gpu-unlock\n说明：Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput\n链接：https://github.com/Zagitta/gpu-unlock\n\n8. JuneYaooo/rea-video\n说明：Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。\n链接：https://github.com/JuneYaooo/rea-video\n\n9. janestreet/agent_skills\n说明：Agent skills\n链接：https://github.com/janestreet/agent_skills\n\n10. amosblomqvist/learnharness\n说明：Agent harness for learning difficult things.\n链接：https://github.com/amosblomqvist/learnharness\n\n11. libracoder/kiri\n说明：Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers \n链接：https://github.com/libracoder/kiri\n\n12. kingcharleslzy-ai/dsh-purge\n说明：dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。\n链接：https://github.com/kingcharleslzy-ai/dsh-purge\n\n13. ersinkoc/phonebox\n说明：Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.\n链接：https://github.com/ersinkoc/phonebox\n\n14. pengchujin/aerial-tv\n说明：给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.\n链接：https://github.com/pengchujin/aerial-tv\n\n15. l0ng-ai/openidea\n说明：The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.\n链接：https://github.com/l0ng-ai/openidea\n",
   "report_html": "<p>GitHub 热门开源软件日报（历史回补）\n日期：2026-11-15<br>历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。<br><br>1. Gathin23/cleanyourtv<br>说明：Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.<br>链接：https://github.com/Gathin23/cleanyourtv<br><br>2. storytold/craft-anything<br>说明：Craft Anything: understand how any software works, and craft your own.<br>链接：https://github.com/storytold/craft-anything<br><br>3. heydamir/unslop<br>说明：A Claude skill that turns vibecoded, AI-looking UI into a designed interface<br>链接：https://github.com/heydamir/unslop<br><br>4. deepseek-ai/DeepInfer<br>说明：DeepInfer: High-performance, large-scale inference framework for DeepSeek models<br>链接：https://github.com/deepseek-ai/DeepInfer<br><br>5. deepseek-ai/dsh-superagent-prototype<br>说明：Towards a More Autonomous Agent System<br>链接：https://github.com/deepseek-ai/dsh-superagent-prototype<br><br>6. anefzaoui/misterdownloadmanager<br>说明：misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux<br>链接：https://github.com/anefzaoui/misterdownloadmanager<br><br>7. Zagitta/gpu-unlock<br>说明：Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput<br>链接：https://github.com/Zagitta/gpu-unlock<br><br>8. JuneYaooo/rea-video<br>说明：Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。<br>链接：https://github.com/JuneYaooo/rea-video<br><br>9. janestreet/agent_skills<br>说明：Agent skills<br>链接：https://github.com/janestreet/agent_skills<br><br>10. amosblomqvist/learnharness<br>说明：Agent harness for learning difficult things.<br>链接：https://github.com/amosblomqvist/learnharness<br><br>11. libracoder/kiri<br>说明：Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers <br>链接：https://github.com/libracoder/kiri<br><br>12. kingcharleslzy-ai/dsh-purge<br>说明：dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。<br>链接：https://github.com/kingcharleslzy-ai/dsh-purge<br><br>13. ersinkoc/phonebox<br>说明：Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.<br>链接：https://github.com/ersinkoc/phonebox<br><br>14. pengchujin/aerial-tv<br>说明：给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.<br>链接：https://github.com/pengchujin/aerial-tv<br><br>15. l0ng-ai/openidea<br>说明：The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.<br>链接：https://github.com/l0ng-ai/openidea<br></p>",
   "items": [
@@ -14,9 +14,9 @@
       "stars": 64669,
       "language": "Python",
       "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-      "plain_summary": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\nDebloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.\n它是干什么的\nDebloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.\n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "像给安卓电视做一次大扫除：通过 Wi-Fi 连上电视，把广告和预装软件藏起来，换成一个类似 Apple TV 的干净首页。",
+      "ai_one_liner": "无需 root、无需拆机、不卸载任何应用，就能把安卓/Google TV 的广告首页换成清爽的类 Apple TV 界面，并支持一键还原。",
+      "detail_text": "大白话：你家的安卓电视开机后满屏广告和用不上的预装 App，这个工具能隔着 Wi-Fi 把它们“藏”起来，再换上一个干净的首页，看起来像 Apple TV。\n\n它是干什么的：一个用 Python 写的命令行工具，通过 Wi-Fi 连接 Android TV 或 Google TV，禁用（不是卸载）广告和臃肿预装应用，并替换默认桌面启动器。\n\n解决什么问题：解决智能电视开机广告多、首页推荐杂乱、预装软件占地方又删不掉的问题。\n\n普通人怎么用：在电脑上装好 Python 环境，运行脚本，按提示输入电视的 IP 地址并完成配对，然后选择要清理的项目和要启用的新桌面。\n\n普通人能不能直接用：有一定门槛。需要会用命令行、知道电视的 IP、会开启电视的开发者调试模式，不适合完全不懂电脑的人。\n\n前置条件：电脑与电视在同一 Wi-Fi 下；电视开启 ADB 调试；电脑安装 Python 及项目依赖；部分电视需要先在电视上确认配对弹窗。\n\n核心亮点：不 root、不拆机、不卸载应用，操作可逆，提供一行命令还原；跨平台，支持多种安卓电视品牌。\n\n限制和风险：依赖 ADB 调试，电视系统更新后可能失效；禁用系统组件可能导致个别功能异常；换启动器后遥控器操作习惯会变；README 未承诺支持所有品牌型号。\n\nREADME 摘要：项目主打“你的电视，去掉广告”，通过 Wi-Fi 对任意 Android TV / Google TV 去臃肿，并用类 Apple TV 的干净启动器替换广告首页；强调无需 root、无需线缆、不卸载任何东西，且可一行命令恢复。"
     },
     {
       "id": "storytold/craft-anything",
@@ -26,9 +26,9 @@
       "stars": 52443,
       "language": "Rust",
       "description": "Craft Anything: understand how any software works, and craft your own.",
-      "plain_summary": "Craft Anything: understand how any software works, and craft your own.",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\nCraft Anything: understand how any software works, and craft your own.\n它是干什么的\nCraft Anything: understand how any software works, and craft your own.\n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "像一个会拆解和仿制的助手：你给它一个网站、App 或游戏，它先研究原版怎么做的，再让 AI 帮你做出自己的版本。",
+      "ai_one_liner": "用真实检查工具分析目标软件，再驱动编码智能体从零构建、对照原版校验并迭代，形成“看懂—仿做—比对—改进”的闭环。",
+      "detail_text": "大白话：你指着一个网站或小游戏说“我想要个类似的”，这个工具会先去研究原版是怎么实现的，然后让 AI 帮你写一个自己的版本，还会拿成品和原版对比、反复修改。\n\n它是干什么的：一个用纯 Rust 写的开源引擎（ArtCraft），把“分析目标软件”和“让 AI 编码智能体重建”串成流程，输出一个新项目。\n\n解决什么问题：解决“想参考某个产品做自己的东西，但不知道从哪下手、也不知道做得像不像”的问题，把逆向观察和 AI 编码结合起来。\n\n普通人怎么用：安装桌面应用，指定一个目标（网址或程序），用自然语言说明你想要什么，然后查看它生成的项目和对比结果。\n\n普通人能不能直接用：不太能。项目自述处于早期 alpha，需要一定技术背景，且生成结果需要人工检查和调整。\n\n前置条件：支持 macOS / Windows / Linux / FreeBSD / Web；需要配置可用的 AI 编码智能体；对目标软件的检查需在其允许的范围内进行。\n\n核心亮点：纯 Rust 实现、跨平台；强调“干净房间”式重建；带自动对照原版的校验与改进环节。\n\n限制和风险：早期 alpha，稳定性未知；仿制他人产品可能涉及版权、商标和许可风险，需自行判断合法性；README 未承诺生成结果可直接商用。\n\nREADME 摘要：项目定位为“看懂任何网站、App 或游戏怎么运作，再让 AI 帮你造一个自己的”，是一个开源、干净房间式的纯 Rust 引擎；流程为指向目标、说明需求、用真实检查工具研究原版、由编码智能体新建项目、对照原版校验并改进。"
     },
     {
       "id": "heydamir/unslop",
@@ -38,9 +38,9 @@
       "stars": 29921,
       "language": "JavaScript",
       "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "plain_summary": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\nA Claude skill that turns vibecoded, AI-looking UI into a designed interface\n它是干什么的\nA Claude skill that turns vibecoded, AI-looking UI into a designed interface\n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "像请了一位设计师给你的 AI 生成页面做“红笔批改”：找出紫色渐变、发光、表情符号标签这些套路感，再一处处改成有设计感的界面。",
+      "ai_one_liner": "把“一眼 AI 味”的界面问题先识别出来，再按产品定位定方向、逐轮修正，让 AI 生成的 UI 变成有自己性格的设计。",
+      "detail_text": "大白话：用 AI 快速生成的网页常常长得一个样——紫色渐变、到处发光、标题全是感叹号。这个工具就是专门挑这些毛病，然后像设计师改稿一样一版版修好。\n\n它是干什么的：一个给 Claude Code、Codex、Google Antigravity 等 AI 编码工具用的“技能”插件，先找出界面里的套路化问题，再根据你的产品确定设计方向，逐轮修改页面。\n\n解决什么问题：解决 AI 生成界面千篇一律、缺乏设计感、排版间距不统一的问题。\n\n普通人怎么用：在终端里用一条命令把插件装进 Claude Code，然后在对话里让它检查并修改你的页面；也支持只给一个网址的线上站点。\n\n普通人能不能直接用：需要会用命令行安装插件，并已经在用 Claude Code 这类 AI 编码工具，纯小白上手有门槛。\n\n前置条件：已安装 Claude Code（或 Codex、Google Antigravity）；项目使用 Next.js、React、Vue、Svelte、Tailwind 或普通 HTML/CSS 之一。\n\n核心亮点：先“找茬”再改，流程像设计师做批注式评审；不限定技术栈；支持仪表盘、App 和落地页，甚至只有链接的线上站点。\n\n限制和风险：效果依赖所用 AI 模型和你的产品描述；修改的是代码，可能引入新问题，需自行检查；README 未说明对复杂设计系统的兼容程度。\n\nREADME 摘要：unslop 是面向 Claude Code、Codex 和 Google Antigravity 的技能，把“vibecoded”、AI 味浓的 UI 变成有自身性格的设计界面；它先找出紫色渐变、发光、表情符号标签、夸张文案和间距不齐等问题，再依据产品设定方向，像设计师做红线批注一样逐轮修屏。"
     },
     {
       "id": "deepseek-ai/DeepInfer",
@@ -50,9 +50,9 @@
       "stars": 28029,
       "language": "Python",
       "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
-      "plain_summary": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\nDeepInfer: High-performance, large-scale inference framework for DeepSeek models\n它是干什么的\nDeepInfer: High-performance, large-scale inference framework for DeepSeek models\n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "像 DeepSeek 自家服务背后的“发动机”，现在把其中一部分开放出来，让有服务器的人也能离线跑 DeepSeek 大模型。",
+      "ai_one_liner": "把 DeepSeek 生产环境用的高性能推理能力开源成离线版本，包含优化算子、并行策略和确定性采样等大规模服务所需的核心特性。",
+      "detail_text": "大白话：你在网页上用 DeepSeek 聊天时，背后有一台很能干的“发动机”在算。这个项目就是那台发动机的一部分，现在开放出来，让有显卡服务器的人自己也能跑。\n\n它是干什么的：DeepSeek 官方开源的高性能推理框架，目前提供离线推理，支持 DeepSeek-V4.1-Flash 模型。\n\n解决什么问题：解决大模型在自有环境里跑得慢、批量处理效率低、结果不稳定等问题，提供面向大规模服务的优化方案。\n\n普通人怎么用：基本用不上。它面向有 GPU 服务器和运维能力的团队，需要按文档配置模型、并行参数和环境变量后运行离线推理。\n\n普通人能不能直接用：不能。没有服务器、不懂部署的人无法直接使用。\n\n前置条件：需要相应 GPU 硬件、Python 环境、模型权重，以及理解并行配置（注意力 DP、MoE EP 等）的能力。\n\n核心亮点：集成 FlashMLA、DeepGEMM、DeepEP 等自研优化算子；支持注意力 DP、MoE 专家并行与负载均衡；异步调度、批不变推理、确定性采样和结构化输出。\n\n限制和风险：目前只支持一个模型；配置项多、调参复杂；开源版是离线推理，不等同于线上服务的全部能力；README 未承诺开箱即用。\n\nREADME 摘要：DeepInfer 是支撑 DeepSeek 大规模生产服务的高性能推理框架，本次开源提供离线推理及规模化服务所需核心特性；支持 DeepSeek-V4.1-Flash，包含优化算子、并行策略、DSpark 与置信度调度验证、SWA 有界重放、异步调度、批不变推理、确定性采样和结构化输出。"
     },
     {
       "id": "deepseek-ai/dsh-superagent-prototype",
@@ -62,9 +62,9 @@
       "stars": 25469,
       "language": "TypeScript",
       "description": "Towards a More Autonomous Agent System",
-      "plain_summary": "Towards a More Autonomous Agent System",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\nTowards a More Autonomous Agent System\n它是干什么的\nTowards a More Autonomous Agent System\n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "像一个只在一个代码仓库里干活的“值班程序员”：有人在 GitHub 上派活，它就自己开个工位去做，做完提 PR 回复。",
+      "ai_one_liner": "探索“尽量少占用人的注意力、尽量多产出价值”的主动式编码智能体原型，把 GitHub 上的请求自动变成独立会话里的工作项和 PR。",
+      "detail_text": "大白话：你在 GitHub 上给某个项目提个需求，这个 AI 会自己接单、单独开一个工作环境去改代码，做完后回到原来的对话里给你一个 PR。\n\n它是干什么的：DeepSeek 团队的研究原型，一个面向单个 GitHub 仓库的主动式编码智能体，打包成 DeepSeek Harness 的插件包，可选接入飞书。\n\n解决什么问题：探索团队如何用智能体分担编码工作，同时避免智能体过度打扰人——只在被要求或团队规则允许时行动，只在需要人处理时才说话。\n\n普通人怎么用：不适合普通用户。需要在支持 DeepSeek Harness 的环境里部署，并让编码智能体按仓库里的 SETUP.md 一步步帮你配置。\n\n普通人能不能直接用：不能。这是研究代码，作者明确说明不是官方产品、不是生产级软件。\n\n前置条件：需要 GitHub 仓库权限和相关配置；需要 DeepSeek Harness 环境；配置步骤较多，官方建议让编码智能体陪同完成。\n\n核心亮点：每个任务在独立会话和目录中进行；结果回到原对话（如 PR）；带网页面板显示需要人处理的事项；强调“按需行动、少打扰”。\n\n限制和风险：作者声明仅供研究参考，可能有 bug，代码风格和工程实践可能不一致；部分论文中的设计尚未实现；使用前需自行审查和适配。\n\nREADME 摘要：dsh-superagent 是面向单个 GitHub 仓库的主动式编码智能体，作为 DeepSeek Harness 的插件包发布；它监听 GitHub（可选飞书），被允许的人派活后开启工作项、在独立会话中处理并回到原对话答复，例如提交 PR，并提供网页面板展示待人工处理事项。作者强调这是研究原型，非官方产品。"
     },
     {
       "id": "anefzaoui/misterdownloadmanager",
@@ -74,9 +74,9 @@
       "stars": 24147,
       "language": "Rust",
       "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
-      "plain_summary": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\nmisterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux\n它是干什么的\nmisterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux\n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "像 IDM 的免费开源替代品：一个从零用 Rust 写的下载管理器，装在 Windows、Mac 或 Linux 上帮你更快下载文件。",
+      "ai_one_liner": "以纯 Rust 从零实现、主打比 IDM 更快的跨平台下载管理器，并提供浏览器扩展接管网页下载。",
+      "detail_text": "大白话：平时浏览器下载大文件又慢又容易断，这个软件像 IDM 一样帮你多线程加速下载，而且免费、开源，三大系统都能装。\n\n它是干什么的：一个从零编写的开源下载管理器，支持 Windows、macOS、Linux，并提供 Firefox 和 Chrome 浏览器扩展。\n\n解决什么问题：解决浏览器自带下载速度慢、大文件管理混乱、商业下载工具收费的问题。\n\n普通人怎么用：从官网或 GitHub Releases 下载对应系统的安装包，装好后安装浏览器扩展，之后网页下载会自动交给它处理。\n\n普通人能不能直接用：可以。提供现成安装包，属于普通用户能直接安装使用的桌面软件。\n\n前置条件：对应操作系统的电脑；使用浏览器接管功能需安装扩展；无需编程知识。\n\n核心亮点：纯 Rust 编写、跨平台；宣称下载速度超过 IDM 且永久免费；有官网、浏览器扩展和评分入口。\n\n限制和风险：“比 IDM 更快”是项目自述，README 未给出可核验的对比数据；下载工具涉及网络请求，需注意来源可信；README 未说明对断点续传、BT 等具体功能的支持范围。\n\nREADME 摘要：Mister Download Manager 自称是从零编写的开源、干净房间式下载管理器，用纯 Rust 实现，支持 Windows、Mac 和 Linux；口号是“比 IDM 下载更快，永久免费”，官网提供下载、帮助和新闻，并提供 Firefox 与 Chrome 浏览器扩展。"
     },
     {
       "id": "Zagitta/gpu-unlock",
@@ -86,9 +86,9 @@
       "stars": 23934,
       "language": "C",
       "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
-      "plain_summary": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\nYour GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput\n它是干什么的\nYour GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput\n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "像给被限速的显卡“解封”：英伟达把消费级 GeForce 的 AI 算力砍了一半，这个工具在开机时把限制去掉。",
+      "ai_one_liner": "在官方驱动加载前解除 GeForce RTX 20/30/40 系列 FP16/BF16/TF32 张量核心半速限制，无需改驱动或刷 BIOS。",
+      "detail_text": "大白话：同样一块芯片，做成专业卡就全速跑 AI，做成 GeForce 就被砍一半。这个工具在开机时悄悄把限速去掉，让消费级显卡跑 AI 更快。\n\n它是干什么的：一个 Linux 下的 C 语言工具，在英伟达官方驱动加载之前解除 GeForce 显卡张量核心在 FP16、BF16、TF32 运算上的半速限制。\n\n解决什么问题：解决消费级 GeForce 显卡跑 AI 训练和推理时算力被人为限制、比同芯片专业卡慢一倍的问题。\n\n普通人怎么用：需要在 Linux 系统上按项目文档安装并配置开机加载，重启后生效；不涉及改驱动或刷显卡 BIOS。\n\n普通人能不能直接用：不能。需要 Linux 使用经验、命令行操作，并理解驱动加载顺序，属于进阶用户工具。\n\n前置条件：Linux 系统；支持的 GeForce RTX 20/30/40 系列显卡；需要在驱动加载前执行。\n\n核心亮点：不改驱动、不刷 VBIOS，英伟达更新驱动后无需重做；宣称 FP16/BF16/TF32 张量吞吐最高翻倍，大模型预填充提升 25–55%，微调提升 25–50%，图像生成提升 30–55%。\n\n限制和风险：仅支持 Linux 和部分 RTX 20/30/40 型号；属于修改硬件行为的操作，可能影响稳定性或保修；性能数字为项目自述，未在 README 中给出完整可复现的测试方法；使用前应评估合规与风险。\n\nREADME 摘要：项目指出英伟达在 GeForce 上把 FP16、BF16、TF32（FP32 累加）的张量核心限制为半速，而同芯片的专业卡为全速；gpu_unlock 在官方驱动加载前于开机阶段移除该限制，无需补丁驱动、无需刷 VBIOS，驱动更新后也无需重做。支持 Ampere（RTX 30）与 Ada Lovelace（RTX 40）多款型号，Ampere 标注为稳定、有 100+ 用户报告。"
     },
     {
       "id": "JuneYaooo/rea-video",
@@ -98,9 +98,9 @@
       "stars": 18873,
       "language": "Python",
       "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-      "plain_summary": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\nReverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。\n它是干什么的\nReverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。\n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "像给视频做“逐镜头解剖”：告诉你每个镜头是实拍、AI 生成还是代码做的，再教你怎么复刻，结果写成一份结构化文档。",
+      "ai_one_liner": "把任意视频逐镜头拆解为可被 AI 智能体逐层阅读的 VIDEO.md 格式，并给出复刻方法，连接“看懂视频”和“重做视频”。",
+      "detail_text": "大白话：你看到一条很酷的短视频，想知道它是怎么拍出来或做出来的。这个工具会一个镜头一个镜头地分析：这段是实拍、AI 生成还是代码渲染，然后告诉你怎么照着做。\n\n它是干什么的：一个 Python 项目，在 Claude Code 或 Codex 等 AI 智能体中运行，对视频做逐镜头逆向分析，并按开源的 VIDEO.md 格式输出拆解结果。\n\n解决什么问题：解决“看到好视频却不知道制作方法、难以复刻”的问题，把视频分析结果变成 AI 能读懂、能继续执行的结构化文档。\n\n普通人怎么用：在支持的环境中安装项目，把视频交给它，让 AI 智能体按流程分析并生成 VIDEO.md，再根据文档里的说明尝试复刻。\n\n普通人能不能直接用：不太能。需要在 Claude Code 或 Codex 中运行，涉及命令行和 AI 智能体配置。\n\n前置条件：Python 3.10 及以上；可用的 Claude Code 或 Codex 环境；待分析的视频文件。\n\n核心亮点：逐镜头判断来源类型（实拍 / AI 生成 / 代码制作）；输出标准化的 VIDEO.md 开放格式，便于智能体分层读取；同时给出复刻思路。\n\n限制和风险：分析准确性依赖所用 AI 模型和视频质量；复刻他人视频可能涉及版权，需自行判断；作者特别声明未发行任何加密货币，谨防同名代币诈骗。\n\nREADME 摘要：rea-video 主打“逆向任何视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻”；每次拆解都写成 VIDEO.md 这一开放格式，供智能体逐层阅读。项目为 Python ≥3.10，运行于 Claude Code / Codex，并提供官网和多语言 README。"
     },
     {
       "id": "janestreet/agent_skills",
@@ -110,9 +110,9 @@
       "stars": 18726,
       "language": "Unknown",
       "description": "Agent skills",
-      "plain_summary": "Agent skills",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\nAgent skills\n它是干什么的\nAgent skills\n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "像一份给 AI 的家教说明书：让聊天机器人变成严格的苏格拉底式老师，一次只问一个问题，带你一步步学会某个主题。",
+      "ai_one_liner": "Jane Street 开源的 AI 智能体技能集合，目前提供把大模型变成严格苏格拉底式私人导师的 SKILL.md 指令。",
+      "detail_text": "大白话：你想让 AI 教你东西，但它总是一口气把答案倒给你。这个项目给 AI 一套教学规则，让它像严格的家教一样，先摸底、再一个一个问题引导你自己想明白。\n\n它是干什么的：Jane Street 从内部仓库导出的 AI 智能体技能集合，每个技能是一个包含 SKILL.md 指令文件的目录。目前包含 socratic-tutor（苏格拉底式导师）。\n\n解决什么问题：解决 AI 辅导时直接给答案、缺乏诊断和循序渐进的问题，让学习过程有技能地图、分级别推进和间隔复习。\n\n普通人怎么用：如果用的 AI 工具支持 SKILL.md 格式，把技能目录复制到智能体的技能文件夹，然后让它“教我某主题”；普通聊天机器人则把 SKILL.md 正文粘贴进对话或系统提示词。\n\n普通人能不能直接用：可以，门槛较低。会用聊天机器人的人粘贴提示词即可，但需要自己准备支持该格式的工具或手动粘贴。\n\n前置条件：一个支持 SKILL.md 的编码智能体，或任意可粘贴长提示词的聊天机器人；明确想学的主题。\n\n核心亮点：来自 Jane Street 日常使用的内部技能；教学流程完整——诊断、0–5 级技能地图、一次一问、间隔复习、最终评估。\n\n限制和风险：目前只有一个技能；项目明确不接收新技能或修改现有文本的 PR；效果取决于所用模型；README 未说明对其他学科或语言的适配程度。\n\nREADME 摘要：这是 Jane Street 的 AI 智能体与聊天机器人技能集合，每个技能是含 SKILL.md 指令的目录。现有 socratic-tutor 把 LLM 变成严格的私人导师，用苏格拉底法教授你选择的主题，包含诊断、0–5 级技能地图、一次一问、间隔复习和最终评估。技能从内部仓库导出，项目不征集新技能，欢迎反馈问题。"
     },
     {
       "id": "amosblomqvist/learnharness",
@@ -122,9 +122,9 @@
       "stars": 17841,
       "language": "TypeScript",
       "description": "Agent harness for learning difficult things.",
-      "plain_summary": "Agent harness for learning difficult things.",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\nAgent harness for learning difficult things.\n它是干什么的\nAgent harness for learning difficult things.\n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "像一个会先摸清你底子再教你的 AI 私教：先测你懂到哪，再规划路线，一步一步讲，还用知识图谱记住你学过什么。",
+      "ai_one_liner": "用 AI 智能体先测量理解边界、再规划依赖路径并逐步教学，靠持久知识图谱跨会话跟踪学习状态。",
+      "detail_text": "大白话：很多 AI 一上来就给你讲一大段，你听没听懂它不知道。这个工具会先问你几个问题摸清底子，再排一条从你现在到目标的路线，一步一步教，还把你学过的内容记下来。\n\n它是干什么的：一个 TypeScript 写的 AI 学习工具（LearnHarness），用智能体规划并教授课程，从你当前的理解水平推进到你的目标。\n\n解决什么问题：解决 AI 教学缺乏诊断、不跟踪学习状态、讲完就忘的问题，让教学建立在已有理解之上并跨会话延续。\n\n普通人怎么用：从官网下载应用，设定学习目标，然后跟着它的提问回答、预测和检查理解，按计划逐步学习。\n\n普通人能不能直接用：可以尝试。提供下载入口，属于面向普通学习者的应用，但仍处于早期项目阶段。\n\n前置条件：下载并安装桌面应用；需要可用的 AI 模型服务；明确的学习目标。\n\n核心亮点：先测量再教学；可视化依赖计划并随理解情况调整；每步都建立在已懂内容上，先修困惑再往上搭；持久知识图谱跨会话保留学习状态。\n\n限制和风险：项目较新，稳定性和教学效果缺乏公开验证；依赖 AI 模型质量；README 未说明支持哪些学科、语言和平台细节；学习数据如何存储需自行了解。\n\nREADME 摘要：LearnHarness 是“用于学习的智能体框架”，用 AI 智能体从你当前理解规划并教授课程到目标；它会建立你理解什么、如何推理的详细画像，并随学习更新，用你的回答和思路决定下一步教什么。流程为测量、规划、教学三步，持久知识图谱跨会话延续。"
     },
     {
       "id": "libracoder/kiri",
@@ -134,9 +134,9 @@
       "stars": 17769,
       "language": "Rust",
       "description": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers ",
-      "plain_summary": "Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers ",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\nSmall, fast containers on macOS, Windows and Linux, plus free public links to share what your containers \n它是干什么的\nSmall, fast containers on macOS, Windows and Linux, plus free public links to share what your containers \n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "它像一个更轻便的 Docker Desktop 替代品，能运行你现有的 Docker 镜像，还能生成公开链接把容器分享给别人。",
+      "ai_one_liner": "用 Rust 重写的轻量容器运行时，兼容现有 docker 命令，主打启动快、空闲占用低，并附带公网分享能力。",
+      "detail_text": "大白话\nDocker Desktop 启动慢、闲着也吃内存，Kiri 就是冲着这个来的：它用 Rust 写了一个更轻的容器运行时，你原来用的 docker 命令、Compose、buildx 基本照旧，只是底层换了个更省资源的引擎。\n\n它是干什么的\n在 macOS、Windows、Linux 上运行 Docker 镜像，并兼容你熟悉的 docker CLI、Compose 和 buildx。README 还提到可以生成免费的公开链接，用来分享你容器里跑的东西。\n\n解决什么问题\n主要解决 Docker Desktop 启动慢、空闲时资源占用高的问题，同时让已经习惯 Docker 工作流的人不用改习惯就能换引擎。\n\n普通人怎么用\n从官方发布页下载安装，然后像平时一样用 docker 命令或 Compose 文件启动容器；需要给别人看效果时，用它的公开链接功能分享。\n\n普通人能不能直接用\n有一定门槛。你得先知道 Docker 是什么、会用命令行，纯小白不适合直接上手。\n\n前置条件\n需要一台 macOS、Windows 或 Linux 电脑，并具备基本的 Docker 使用经验；具体安装步骤以官方文档为准。\n\n核心亮点\nRust 实现、体积小启动快；兼容现有 docker CLI、Compose、buildx；支持免费公开链接分享；界面支持 42 种语言。\n\n限制和风险\nREADME 未说明与 Docker Desktop 的全部功能差异，某些高级特性可能不覆盖；公开链接意味着你的容器内容会暴露到公网，分享前要确认里面没有敏感数据。\n\nREADME 摘要\n项目定位是「macOS、Windows、Linux 上的小型快速容器运行时」，明确对比 Docker Desktop 启动慢、空闲重的问题，强调可运行 Docker 镜像并配合现有 docker CLI、Compose 和 buildx 使用，采用 Apache 2.0 许可证。"
     },
     {
       "id": "kingcharleslzy-ai/dsh-purge",
@@ -146,9 +146,9 @@
       "stars": 17731,
       "language": "JavaScript",
       "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-      "plain_summary": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\ndsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。\n它是干什么的\ndsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。\n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "它是给 DeepSeek Harness 桌面端装的一个社区维护插件，用来做状态自检、提示词管理和更新回滚，让这个 AI 工具跑得更稳。",
+      "ai_one_liner": "DeepSeek Harness 的社区维护版自托管控件，通过大量宿主补丁和状态自检提升兼容性与可维护性。",
+      "detail_text": "大白话\n你可以把它理解成给 DeepSeek Harness 这个 AI 工具打的一套「补丁包 + 体检工具」：装上之后它会检查运行状态、管理提示词、处理更新，出问题时还能回滚到本机备份。\n\n它是干什么的\nREADME 描述它是给 DeepSeek Harness 的自托管控件（俗称「破甲」插件），包含 73 条宿主补丁、25 层状态自检，以及左侧栏的整页设置面板，并支持更新和本机备份回滚。\n\n解决什么问题\n解决宿主版本兼容、状态异常难排查、提示词难管理、升级出问题不好恢复这几类麻烦，让这个 AI 工具在日常使用中更稳定。\n\n普通人怎么用\n按 README 的安装说明装到 DeepSeek Harness 桌面端，然后在左侧栏的设置面板里做状态检查和配置；升级前留意备份，出问题用回滚。\n\n普通人能不能直接用\n不太适合纯小白。它面向的是已经在用 DeepSeek Harness 桌面端、愿意折腾插件和配置的用户。\n\n前置条件\n需要先安装 DeepSeek Harness Desktop（README 标注适配 0.2.2-rc.3 等版本），并按其说明完成安装；多 profile 环境要核对实际运行的 profile 和宿主目录。\n\n核心亮点\n73 条宿主补丁、25 层状态自检、整页设置面板、更新与本机备份回滚；保留上游版权和 MIT 许可证，社区独立维护。\n\n限制和风险\n目前只支持官方 Desktop 和 Web，TUI、headless 没有独立适配；第三方客户端的内核版本与外壳版本要分别记录，兼容性不能想当然；这类深度修改宿主的插件在宿主升级后容易失效，需要跟着更新。\n\nREADME 摘要\n项目自称「DeepSeek Harness 社区维护版」，当前版本 1.7.33，适配 DSH Desktop 0.2.2-rc.3 等版本，强调宿主兼容、状态诊断、提示词管理、更新与本机备份回滚，并说明上游作者署名与 MIT 许可证情况。"
     },
     {
       "id": "ersinkoc/phonebox",
@@ -158,9 +158,9 @@
       "stars": 16126,
       "language": "JavaScript",
       "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-      "plain_summary": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\nTurn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.\n它是干什么的\nTurn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.\n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "它能把一台闲置的旧安卓手机变成电脑的副屏控制面板，显示电脑状态、控制音乐和自动化，通过 USB 或 Wi-Fi 连接。",
+      "ai_one_liner": "把旧安卓手机改造成电脑的桌面触控面板，内置 124 个小组件和 30 套模板，无需 root 和云服务。",
+      "detail_text": "大白话\n家里有淘汰的旧安卓手机别扔，装上 PhoneBox 后它就能变成电脑旁边的一块小屏幕：看 CPU 占用、控制音乐播放、点按钮触发自动化，还能显示 AI 编程会话的状态。\n\n它是干什么的\n把旧安卓手机变成 Windows、Linux、macOS 电脑的可定制桌面面板和触控控制台，提供 124 个小组件、30 套模板，覆盖系统监控、AI 编程、媒体和自动化，支持 13 种语言。\n\n解决什么问题\n解决旧手机闲置浪费、想要一块便宜的副屏或快捷控制面板的问题，同时避免依赖云服务带来的隐私和联网顾虑。\n\n普通人怎么用\n在电脑上装 PhoneBox 的 Agent 端，手机装配套应用，用 USB 或配对 Wi-Fi 连上，然后挑模板或自己摆小组件。官网有在线演示可以先看效果。\n\n普通人能不能直接用\n可以，门槛不高。README 强调不需要 root、不需要注册 PhoneBox 账号、不需要云服务，按发布页下载安装即可。\n\n前置条件\n一台旧安卓手机、一台 Windows/Linux/macOS 电脑，以及 USB 线或同一 Wi-Fi 网络。\n\n核心亮点\n124 个小组件、30 套模板、13 种语言；USB 或配对 Wi-Fi 连接；无需 root、账号和云服务；跨三大桌面系统。\n\n限制和风险\n手机和电脑需要保持连接，Wi-Fi 不稳定时体验会打折；小组件和模板的具体能力以 README 和文档为准，别指望它能替代专业监控软件；长期插电当面板用要注意手机电池老化。\n\nREADME 摘要\n项目定位是「把旧安卓手机变成电脑的桌面面板」，提供 PC 状态、AI 编程会话、音乐和触控控制，支持 USB 或 Wi-Fi，覆盖 Windows、Linux、macOS，明确不需要 root、PhoneBox 账号或云服务，并提供在线演示和下载入口。"
     },
     {
       "id": "pengchujin/aerial-tv",
@@ -170,9 +170,9 @@
       "stars": 14710,
       "language": "Kotlin",
       "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
-      "plain_summary": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\n给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.\n它是干什么的\n给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.\n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "它像一个给国产电视换上的干净桌面，仿 Apple TV 风格，没有广告和推荐流，开机自动接管，只放你自己的应用和壁纸。",
+      "ai_one_liner": "面向小米、TCL 等国产电视的开源 Android TV 桌面，用 tvOS 风格界面替掉广告满屏的系统桌面。",
+      "detail_text": "大白话\n很多国产电视一开机就是满屏剧集推荐、会员角标和广告。Aerial 就是把这些全换掉，给你一个像 Apple TV 那样干净的桌面：只有你的 App、壁纸和航拍屏保。\n\n它是干什么的\n一个参照 tvOS 设计的开源 Android TV 桌面（launcher），适合小米、TCL、创维、索尼等国产电视，也能装在电视盒子和投影仪上，开机自动进入，待机时不会被系统清理。\n\n解决什么问题\n解决国产电视系统桌面广告多、推荐流干扰、界面杂乱的问题，让电视回归「打开就用自己装的 App」的简单体验。\n\n普通人怎么用\n从发布页下载 APK，拷到电视上安装，然后把它设为默认桌面（具体安装步骤 README 有说明），之后开机就会自动进入 Aerial。\n\n普通人能不能直接用\n基本可以，但需要会往电视上侧载 APK、会改默认桌面设置，对完全不懂电视设置的人还是有一点门槛。\n\n前置条件\n一台 Android TV 5.0 以上的电视或盒子；4.0–4.4 有 Lite 测试版；需要能安装第三方 APK 并设置默认启动器。\n\n核心亮点\n无广告、无推荐流；tvOS 风格首页和应用网格；航拍屏保；开机自动接管、待机不被清理；MIT 许可证开源。\n\n限制和风险\n替换系统桌面可能影响电视原有功能入口，部分品牌电视对第三方 launcher 有限制；系统升级后可能被重置回原桌面；Lite 版仍是测试版，稳定性未知。\n\nREADME 摘要\n项目自称「给国产电视的一块干净桌面」，参照 Apple TV 设计，强调没有广告和推荐流，只有 App、壁纸和航拍屏保，适合小米、TCL、创维、索尼等电视及盒子、投影仪，开机自动进入，采用 MIT 许可证，支持 Android TV 5.0+。"
     },
     {
       "id": "l0ng-ai/openidea",
@@ -182,9 +182,9 @@
       "stars": 14496,
       "language": "TypeScript",
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
-      "plain_summary": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
-      "ai_one_liner": "历史补录参考：目标日期前 30 天内创建的高星 GitHub 项目。",
-      "detail_text": "大白话\nThe IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.\n它是干什么的\nThe IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.\n解决什么问题\n用于反映该目标日期附近新出现的 GitHub 高星开源项目。\n普通人怎么用\n先查看项目 README、Releases 和 Issue，再判断是否适合直接使用。\n限制和风险\n历史补录参考快照：按目标日期前的 GitHub 新建仓库搜索结果重建；Star 为补录时当前总 Star，并非目标日历史值。\nREADME 摘要\n这是历史回填参考数据，未调用 AI 重新总结 README。"
+      "plain_summary": "它像一个用 Rust 重写的 IntelliJ IDEA，保留 IDEA 的快捷键和操作习惯，但启动和运行更快，还自带调试器、Git、终端、数据库和 HTTP 工具。",
+      "ai_one_liner": "以 Rust 为核心重建 IntelliJ IDEA 式工作流的原生 IDE，覆盖 60 多种语言的编辑、调试与数据库、HTTP 客户端。",
+      "detail_text": "大白话\n如果你用过 IntelliJ IDEA，OpenIDEA 想做的就是让你换过去几乎不用重新学：快捷键、工具窗口、全局搜索都照旧，但底层换成 Rust，目标是更轻更快。\n\n它是干什么的\n一个原生 IDE，把 IntelliJ IDEA 的工作方式（键位、工具窗口、随处搜索）搬到 Rust 核心的应用里，包含编辑器、代码洞察、调试器、Git、终端、数据库和 HTTP 客户端，支持 60 多种语言，覆盖 macOS、Windows、Linux。\n\n解决什么问题\n解决传统 Java 系 IDE 启动慢、占内存大的问题，同时让习惯 IDEA 操作的人不必适应新键位就能用上更轻的编辑器。\n\n普通人怎么用\n从发布页下载对应系统安装包，macOS 也可以用 Homebrew 安装；打开项目后按 IDEA 的习惯操作即可。\n\n普通人能不能直接用\n不适合完全不懂编程的人。它是给开发者用的工具，需要你会写代码、会用 IDE。\n\n前置条件\n一台 macOS、Windows 或 Linux 电脑；基本的编程和 IDE 使用经验；macOS 用 Homebrew 安装需要先装 Homebrew。\n\n核心亮点\nIDEA 风格键位和工具窗口；Rust 核心的原生应用；编辑器、调试、Git、终端、数据库、HTTP 客户端一体化；支持 60 多种语言；三平台构建。\n\n限制和风险\nREADME 未说明它与 IntelliJ IDEA 在插件生态和语言支持深度上的差距，复杂项目的代码洞察能力需要实际验证；作为较新的项目，稳定性和长期维护情况要自己评估。\n\nREADME 摘要\n项目口号是「你熟悉的 IDE，用 Rust 重建」，强调把 IntelliJ IDEA 的键位、工具窗口和随处搜索带到 Rust 核心的原生应用中，提供编辑器、代码洞察、调试器、Git、终端、数据库和 HTTP 客户端，支持 60 多种语言，构建覆盖 macOS、Windows、Linux，macOS 可用 Homebrew 安装。"
     }
   ]
 }
